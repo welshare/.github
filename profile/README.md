@@ -8,6 +8,18 @@ You can try out our user facing "wallet" app that allows user to manage keys by 
 
 Our initial domain focus includes diabetes research but we're expanding into broader therapeutic areas, with the vision of accelerating scientific discovery and fostering participatory medicine that's driven itself by artificial intelligence.
 
+## Documentation: 
+- https://docs.welshare.app
+- https://docs.welshare.app/sdk-docs/
+ 
+## Packages 
+
+- The SDK: https://www.npmjs.com/package/@welshare/sdk
+- React SDK (helps submitting data easily): https://www.npmjs.com/package/@welshare/react
+- Questionnaire React Components: https://www.npmjs.com/package/@welshare/questionnaire
+  - Storybook: https://welshare-questionnaire-storybook.vercel.app/
+
+
 <!--
 
 **Here are some ideas to get you started:**
